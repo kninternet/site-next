@@ -110,6 +110,12 @@ export function Footer() {
           </p>
           <p className="text-sm text-white/45">Fibra óptica com rede própria no RJ</p>
         </div>
+
+        <address className="mt-6 text-center text-xs not-italic leading-relaxed text-white/40 sm:text-left">
+          KN Serviço de Informática e Telecomunicações Ltda — CNPJ 70.450.078/0001-93
+          <br />
+          Rua Sete de Setembro, 71, Sala 1801 — Centro, Rio de Janeiro/RJ — CEP 20050-005
+        </address>
       </div>
     </footer>
   )
