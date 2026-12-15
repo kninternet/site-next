@@ -21,7 +21,7 @@ const columns = [
       { label: 'PIX Copia e Cola', href: '/#autoatendimento' },
       { label: 'Abrir chamado', href: '/#autoatendimento' },
       { label: 'Transparência', href: '/#faq' },
-      { label: 'LGPD', href: '/#faq' },
+      { label: 'Política de Privacidade (LGPD)', href: '/politica-de-privacidade' },
     ],
   },
 ]
